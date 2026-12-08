@@ -1,0 +1,5 @@
+DEBUG: Variable x = 42
+INFO: Processing request ID 12345
+WARNING: Rate limit approaching 90%
+ERROR: Invalid JSON payload received
+INFO: Response sent in 234ms

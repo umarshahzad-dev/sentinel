@@ -1,0 +1,5 @@
+INFO: Server listening on port 8080
+ERROR: Failed to parse configuration file
+WARNING: Deprecated API endpoint used
+INFO: Health check passed
+ERROR: Disk I/O error on /dev/sda1
